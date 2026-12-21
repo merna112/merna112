@@ -38,10 +38,6 @@ Additional hands-on tools: WebSockets, Kong API Gateway, Supabase Row-Level Secu
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/merna112" alt="Mirna's GitHub contribution chart" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=merna112&theme=github-light&hide_border=true" alt="Mirna's GitHub contribution activity graph" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=merna112&show_icons=true&hide_border=true" alt="Mirna's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=merna112&layout=compact&hide_border=true" alt="Mirna's top languages" />
-</p>
