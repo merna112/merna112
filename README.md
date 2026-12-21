@@ -35,9 +35,3 @@ Additional hands-on tools: WebSockets, Kong API Gateway, Supabase Row-Level Secu
   <img src="https://streak-stats.demolab.com?user=merna112&theme=default&hide_border=true" alt="Mirna's GitHub streak" />
 </p>
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=merna112&theme=github-light&hide_border=true" alt="Mirna's GitHub contribution activity graph" width="100%" />
-</p>
-
