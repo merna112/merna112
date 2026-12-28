@@ -7,10 +7,25 @@
 - 👩‍💻 I'm currently a **Junior Backend Engineer at Qusah Stores** (2026 - Current), building multi-tenant SaaS backends with Node.js, TypeScript and PostgreSQL
 - 🏅 **2nd place internationally** in a Bioengineering & Diagnostics innovation competition, and co-author of *"Evaluating ML Techniques for Breast Cancer Detection"* (MEJ, 2025)
 - 💬 Ask me about **backend development, event-driven microservices, cloud native, DevOps, [AWS](https://aws.amazon.com), LLM APIs, [Node.js](https://nodejs.org), [Python](https://www.python.org), and [TypeScript](https://www.typescriptlang.org)**
-- 📇 Connect on [LinkedIn](https://www.linkedin.com/in/mirna-ibrahim-4b4426269), [Portfolio](https://portfolio-five-umber-54.vercel.app), and GitHub
-- 📃 Explore my [featured projects](#pinned) below
+- 🛠️ Maintainer of [backend-starter-kit](https://github.com/merna112/backend-starter-kit) and open-source contributor
+- 🌐 Portfolio: [portfolio-five-umber-54.vercel.app](https://portfolio-five-umber-54.vercel.app) · Connect on [LinkedIn](https://www.linkedin.com/in/mirna-ibrahim-4b4426269)
 
 **Note:** This is a private, personal account. Any code repositories created as merna112 are not directly linked with my work at Qusah Stores unless explicitly stated.
+
+
+## Featured Projects
+
+- **[backend-starter-kit](https://github.com/merna112/backend-starter-kit)** — Modular Node.js + TypeScript backend starter kit with advanced auth, dynamic RBAC, BullMQ background jobs, Redis caching, and testing
+- **[cloud-learning-platform](https://github.com/merna112/cloud-learning-platform)** — 5 FastAPI microservices with Apache Kafka, AWS infrastructure via Terraform, Docker and Kubernetes autoscaling
+- **[KubeCloudAI](https://github.com/merna112/KubeCloudAI)** — MERN platform with JWT/OAuth 2.0, RBAC, a live multi-language code editor, and secure 50MB file uploads
+- **[ecommerce-microservices-mvc](https://github.com/merna112/ecommerce-microservices-mvc)** — Multi-vendor e-commerce with Next.js, PostgreSQL, Supabase Row-Level Security, and per-vendor order splitting
+
+## Open Source Contributions
+
+- [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/59) — SQLite CHECK constraint nullability fix, merged
+- [SupplyShield-AI](https://github.com/rajshekharbind/SupplyShield-AI/pull/218) — OpenAPI contract test suite, merged
+- [upsertmany](https://github.com/marden-melo/upsertmany/pull/6) — Verified PrismaNeon adapter against real Neon (direct + pooler, transaction rollback) and documented it, merged
+- [smart-attendance](https://github.com/nem-web/smart-attendance/pull/602) — Dashboard attendance trend fix across backend and frontend, merged
 
 ## Technical Skills
 
