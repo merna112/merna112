@@ -4,7 +4,7 @@
 
 <h2 align="center">Hey everyone 👋 I'm Mirna</h2>
 
-- 👩‍💻 I'm currently a **Junior Backend Engineer at Qusah Stores** (2026 - Current), building multi-tenant SaaS backends with Node.js, TypeScript and PostgreSQL
+- 👩‍💻 **Junior Backend Engineer** with a strong focus on building reliable, scalable, and maintainable backend systems. Experienced in designing multi-tenant architectures with strict tenant isolation, implementing granular authorization, and developing event-driven processing and caching strategies. Emphasizes clean, well-tested, and observable code, with an ownership mindset across the software lifecycle — from system design and implementation to production maintenance. Also contributes to open-source tools, building solutions that other developers can rely on.
 - 🏅 **2nd place internationally** in a Bioengineering & Diagnostics innovation competition, and co-author of *"Evaluating ML Techniques for Breast Cancer Detection"* (MEJ, 2025)
 - 💬 Ask me about **backend development, event-driven microservices, cloud native, DevOps, [AWS](https://aws.amazon.com), LLM APIs, [Node.js](https://nodejs.org), [Python](https://www.python.org), and [TypeScript](https://www.typescriptlang.org)**
 - 🛠️ Maintainer of [backend-starter-kit](https://github.com/merna112/backend-starter-kit) and open-source contributor
