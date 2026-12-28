@@ -15,6 +15,7 @@
 
 ## Featured Projects
 
+- **[hookvera](https://github.com/merna112/hookvera)** — Open-source webhooks platform with HMAC-signed delivery, exponential-backoff retries, dead-letter handling, and SSRF protection
 - **[backend-starter-kit](https://github.com/merna112/backend-starter-kit)** — Modular Node.js + TypeScript backend starter kit with advanced auth, dynamic RBAC, BullMQ background jobs, Redis caching, and testing
 - **[cloud-learning-platform](https://github.com/merna112/cloud-learning-platform)** — 5 FastAPI microservices with Apache Kafka, AWS infrastructure via Terraform, Docker and Kubernetes autoscaling
 - **[KubeCloudAI](https://github.com/merna112/KubeCloudAI)** — MERN platform with JWT/OAuth 2.0, RBAC, a live multi-language code editor, and secure 50MB file uploads
