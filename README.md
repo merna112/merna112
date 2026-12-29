@@ -10,8 +10,6 @@
 - 🛠️ Maintainer of [backend-starter-kit](https://github.com/merna112/backend-starter-kit) and open-source contributor
 - 🌐 Portfolio: [portfolio-five-umber-54.vercel.app](https://portfolio-five-umber-54.vercel.app) · Connect on [LinkedIn](https://www.linkedin.com/in/mirna-ibrahim-4b4426269)
 
-**Note:** This is a private, personal account. Any code repositories created as merna112 are not directly linked with my work at Qusah Stores unless explicitly stated.
-
 
 ## Featured Projects
 
