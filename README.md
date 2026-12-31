@@ -7,8 +7,10 @@
 - 👩‍💻 **Junior Backend Engineer** with a strong focus on building reliable, scalable, and maintainable backend systems. Experienced in designing multi-tenant architectures with strict tenant isolation, implementing granular authorization, and developing event-driven processing and caching strategies. Emphasizes clean, well-tested, and observable code, with an ownership mindset across the software lifecycle — from system design and implementation to production maintenance. Also contributes to open-source tools, building solutions that other developers can rely on.
 - 🏅 **2nd place internationally** in a Bioengineering & Diagnostics innovation competition, and co-author of *"Evaluating ML Techniques for Breast Cancer Detection"* (MEJ, 2025)
 - 💬 Ask me about **backend development, event-driven microservices, cloud native, DevOps, [AWS](https://aws.amazon.com), LLM APIs, [Node.js](https://nodejs.org), [Python](https://www.python.org), and [TypeScript](https://www.typescriptlang.org)**
-- 🛠️ Maintainer of [backend-starter-kit](https://github.com/merna112/backend-starter-kit) and open-source contributor
+- 🛠️ Maintainer of [backend-starter-kit](https://github.com/merna112/backend-starter-kit) and [hookvera](https://github.com/merna112/hookvera), and an active open-source contributor
 - 🌐 Portfolio: [portfolio-five-umber-54.vercel.app](https://portfolio-five-umber-54.vercel.app) · Connect on [LinkedIn](https://www.linkedin.com/in/mirna-ibrahim-4b4426269)
+
+**Note:** This is a private, personal account. Repositories here are personal and open-source work unless explicitly stated otherwise.
 
 
 ## Featured Projects
@@ -21,10 +23,21 @@
 
 ## Open Source Contributions
 
-- [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/59) — SQLite CHECK constraint nullability fix, merged
-- [SupplyShield-AI](https://github.com/rajshekharbind/SupplyShield-AI/pull/218) — OpenAPI contract test suite, merged
-- [upsertmany](https://github.com/marden-melo/upsertmany/pull/6) — Verified PrismaNeon adapter against real Neon (direct + pooler, transaction rollback) and documented it, merged
-- [smart-attendance](https://github.com/nem-web/smart-attendance/pull/602) — Dashboard attendance trend fix across backend and frontend, merged
+Recent merged work (December 2026):
+
+- [SupplyShield-AI #225](https://github.com/rajshekharbind/SupplyShield-AI/pull/225) — Email subject sanitization against header injection, merged
+- [SupplyShield-AI #226](https://github.com/rajshekharbind/SupplyShield-AI/pull/226) — Typed response models for knowledge and MCP API endpoints, merged
+- [SupplyShield-AI #227](https://github.com/rajshekharbind/SupplyShield-AI/pull/227) — Cross-tenant isolation test matrix (detail, list, and WebSocket leakage checks), merged
+- [sql-rewrite-scorecard #159](https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/159) — Recognize `FETCH FIRST 1 ROW ONLY` in the min-limit rule; merged with ECWoC 2027 `level 1` label
+- [CollabSpace #104](https://github.com/piyusshhjangid/CollabSpace/pull/104) — Field-level Zod validation errors without echoing submitted secrets, merged
+- [sql-rewrite-scorecard #59](https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/59) — SQLite CHECK constraint nullability fix, merged
+- [SupplyShield-AI #218](https://github.com/rajshekharbind/SupplyShield-AI/pull/218) — OpenAPI contract test suite, merged
+- [upsertmany #6](https://github.com/marden-melo/upsertmany/pull/6) — Verified Prisma Neon adapter against real Neon (direct + pooler, transaction rollback) and documented it, merged
+- [smart-attendance #602](https://github.com/nem-web/smart-attendance/pull/602) — Dashboard attendance trend fix across backend and frontend, merged
+
+Currently contributing (open / draft PRs in review): CyberShield, Open-Agents, shelfmark, VanDrishti, and sentinel-lint — backend search and UTC bucketing, token-usage tests, extension internationalization, documentation, and a Python security lint rule.
+
+As a maintainer, I review contributor PRs on backend-starter-kit and hookvera, keep contributor issues documented with context and acceptance criteria, and merge through CI-checked pull requests.
 
 ## Technical Skills
 
